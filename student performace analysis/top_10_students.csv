@@ -1,0 +1,11 @@
+Student_ID,Gender,Maths,Science,English,Computer,Attendance,Total,average,percentage,Grade,result,rank
+40,Male,91,92,79,76,73.0,338,84.5,84.5,A,pass,1
+30,Female,100,74,68,80,72.0,322,80.5,80.5,A,pass,2
+24,Female,90,72,80,77,100.0,319,79.75,79.75,B,pass,3
+93,Female,96,99,68,45,78.0,308,77.0,77.0,B,pass,4
+59,Male,98,76,52,77,88.0,303,75.75,75.75,B,pass,5
+15,Female,72,75,73,82,83.0,302,75.5,75.5,B,pass,6
+36,Male,60,88,56,95,71.0,299,74.75,74.75,B,pass,7
+91,Female,46,73,77,100,69.0,296,74.0,74.0,B,pass,8
+49,Female,54,86,86,67,95.0,293,73.25,73.25,B,pass,9
+1,Male,82,70,67,72,95.0,291,72.75,72.75,B,pass,10
