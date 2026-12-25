@@ -1,0 +1,12 @@
+Category,Bank Transfer,Cash,Credit Card,Debit Card,UPI,unknown
+Education,0,5930,2677,934,1551,0
+Entertainment,0,194,418,1717,5788,0
+Food,0,3751,3297,2779,15631,0
+Groceries,0,13113,1496,4973,19177,1278
+Healthcare,0,790,1110,1408,3574,0
+Housing,138000,0,0,0,0,0
+Other,0,563,644,329,4358,0
+Shopping,0,2123,5444,2893,15268,178
+Transport,0,5679,3741,6138,13869,752
+Utilities,0,2485,780,1685,20067,0
+unknown,0,935,0,0,1248,0

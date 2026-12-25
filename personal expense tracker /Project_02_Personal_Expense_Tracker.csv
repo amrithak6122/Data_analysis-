@@ -1,0 +1,389 @@
+Transaction_ID,Date,Type,Category,Description,Amount,Payment_Method
+TXN0001,2026-01-01,Income,Salary,Monthly salary,42000,Bank Transfer
+TXN0012,2026-01-01,Expense,Shopping,Personal care,527,UPI
+TXN0002,2026-01-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0007,2026-01-04,Expense,Food,Lunch,227,Debit Card
+TXN0029,2026-01-04,Expense,Utilities,Internet bill,599,Cash
+TXN0022,2026-01-05,Expense,Groceries,Supermarket,1692,Debit Card
+TXN0003,2026-01-08,Expense,Utilities,Electricity bill,650,UPI
+TXN0023,2026-01-12,Expense,Other,Small household purchase,304,UPI
+TXN0021,2026-01-14,Expense,Shopping,Personal care,357,UPI
+TXN0011,2026-01-15,Expense,Transport,Fuel,444,Debit Card
+TXN0026,2026-01-15,Expense,Utilities,Mobile recharge,375,Cash
+TXN0027,2026-01-15,Expense,Other,Small household purchase,287,Credit Card
+TXN0008,2026-01-16,Expense,Transport,Auto ride,230,UPI
+TXN0014,2026-01-17,Expense,Education,Books,764,Debit Card
+TXN0020,2026-01-18,Expense,Groceries,Vegetables,509,Cash
+TXN0016,2026-01-19,Expense,Other,Small household purchase,329,Debit Card
+TXN0004,2026-01-21,Expense,Transport,Auto ride,122,Debit Card
+TXN0017,2026-01-23,Expense,Healthcare,Pharmacy,737,UPI
+TXN0019,2026-01-23,Expense,Transport,Fuel,858,UPI
+TXN0010,2026-01-24,Expense,Transport,Bus fare,58,UPI
+TXN0006,2026-01-25,Expense,Entertainment,Streaming subscription,499,UPI
+TXN0024,2026-01-25,Expense,Transport,Auto ride,324,Debit Card
+TXN0005,2026-01-26,Expense,Utilities,Internet bill,793,UPI
+TXN0009,2026-01-26,Expense,Groceries,Vegetables,292,Credit Card
+TXN0025,2026-01-27,Expense,Transport,Bus fare,52,UPI
+TXN0015,2026-01-28,Expense,Groceries,Vegetables,315,Cash
+TXN0018,2026-01-28,Expense,Food,Lunch,142,Cash
+TXN0013,2026-01-29,Expense,Groceries,Vegetables,399,Cash
+TXN0030,2026-01-30,Expense,Groceries,Vegetables,107,UPI
+TXN0031,2026-01-30,Expense,Transport,Auto ride,112,
+TXN0028,2026-01-31,Expense,Education,Books,215,Cash
+TXN0032,2026-02-01,Income,Salary,Monthly salary,42000,Bank Transfer
+TXN0043,2026-02-01,Expense,Utilities,Mobile recharge,329,UPI
+TXN0057,2026-02-01,Expense,Entertainment,Movie ticket,360,Debit Card
+TXN0042,2026-02-02,Expense,Groceries,Supermarket,1060,Cash
+TXN0048,2026-02-02,Expense,Food,Lunch,104,UPI
+TXN0034,2026-02-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0039,2026-02-03,Expense,Education,Books,577,Cash
+TXN0047,2026-02-03,Expense,Food,Tea and snacks,160,UPI
+TXN0054,2026-02-04,Expense,Transport,Fuel,839,Debit Card
+TXN0058,2026-02-04,Expense,Groceries,Supermarket,1621,Cash
+TXN0050,2026-02-05,Expense,Transport,Auto ride,152,Cash
+TXN0052,2026-02-06,Expense,Food,Restaurant,602,UPI
+TXN0035,2026-02-08,Expense,Utilities,Electricity bill,850,UPI
+TXN0036,2026-02-09,Expense,Transport,Auto ride,252,UPI
+TXN0053,2026-02-10,Expense,Transport,Fuel,778,UPI
+TXN0044,2026-02-11,Expense,Shopping,Personal care,274,UPI
+TXN0041,2026-02-13,Expense,Food,Lunch,87,Credit Card
+TXN0051,2026-02-14,Expense,Food,Restaurant,795,UPI
+TXN0033,2026-02-15,Income,Freelance,Freelance payment,3000,Bank Transfer
+TXN0049,2026-02-16,Expense,Entertainment,Movie ticket,190,UPI
+TXN0040,2026-02-17,Expense,Utilities,Internet bill,710,UPI
+TXN0038,2026-02-19,Expense,Transport,Fuel,434,Credit Card
+TXN0046,2026-02-20,Expense,Transport,Fuel,644,UPI
+TXN0056,2026-02-21,Expense,Utilities,Internet bill,669,UPI
+TXN0037,2026-02-23,Expense,Groceries,Vegetables,468,Credit Card
+TXN0059,2026-02-24,Expense,Transport,Auto ride,179,Cash
+TXN0045,2026-02-26,Expense,Transport,Auto ride,157,UPI
+TXN0055,2026-02-28,Expense,Entertainment,Movie ticket,289,UPI
+TXN0060,2026-03-01,Income,Salary,Monthly salary,42000,Bank Transfer
+TXN0086,2026-03-02,Expense,Groceries,Vegetables,436,Debit Card
+TXN0061,2026-03-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0063,2026-03-04,Expense,Shopping,Clothing,2000,UPI
+TXN0064,2026-03-04,Expense,Utilities,Mobile recharge,374,UPI
+TXN0068,2026-03-04,Expense,Other,Small household purchase,340,UPI
+TXN0077,2026-03-06,Expense,Food,Lunch,142,UPI
+TXN0062,2026-03-08,Expense,Utilities,Electricity bill,1400,UPI
+TXN0083,2026-03-09,Expense,Food,Lunch,325,UPI
+TXN0066,2026-03-10,Expense,Groceries,Supermarket,994,UPI
+TXN0075,2026-03-10,Expense,Groceries,Supermarket,1922,UPI
+TXN0073,2026-03-13,Expense,Shopping,Personal care,448,Credit Card
+TXN0067,2026-03-14,Expense,Groceries,Supermarket,1940,UPI
+TXN0072,2026-03-14,Expense,Food,Restaurant,942,Debit Card
+TXN0087,2026-03-16,Expense,Transport,Bus fare,22,Credit Card
+TXN0069,2026-03-18,Expense,Food,Tea and snacks,167,Credit Card
+TXN0076,2026-03-18,Expense,Transport,Bus fare,58,UPI
+TXN0081,2026-03-18,Expense,Entertainment,Movie ticket,194,Cash
+TXN0079,2026-03-19,Expense,Groceries,Vegetables,164,UPI
+TXN0078,2026-03-20,Expense,Food,Restaurant,913,Credit Card
+TXN0065,2026-03-21,Expense,Groceries,Supermarket,1640,UPI
+TXN0085,2026-03-21,Expense,Healthcare,Pharmacy,626,Debit Card
+TXN0070,2026-03-25,Expense,Education,Books,616,Cash
+TXN0080,2026-03-25,Expense,Groceries,Supermarket,1212,Cash
+TXN0074,2026-03-29,Expense,Groceries,Vegetables,112,UPI
+TXN0082,2026-03-29,Expense,Utilities,Internet bill,630,Debit Card
+TXN0071,2026-03-30,Expense,Shopping,Clothing,1227,UPI
+TXN0088,2026-03-30,Expense,Shopping,Clothing,1926,Credit Card
+TXN0084,2026-03-31,Expense,Utilities,Mobile recharge,359,Cash
+TXN0089,2026-03-31,Expense,Groceries,Vegetables,504,UPI
+TXN0090,2026-04-01,Income,Salary,Monthly salary,42000,Bank Transfer
+TXN0092,2026-04-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0110,2026-04-04,Expense,Transport,Bus fare,56,UPI
+TXN0103,2026-04-06,Expense,Entertainment,Movie ticket,329,UPI
+TXN0107,2026-04-06,Expense,Groceries,Supermarket,408,Debit Card
+TXN0109,2026-04-07,Expense,Food,Restaurant,794,UPI
+TXN0093,2026-04-08,Expense,Utilities,Electricity bill,1000,UPI
+TXN0116,2026-04-11,Expense,Transport,Auto ride,235,Credit Card
+TXN0104,2026-04-13,Expense,Groceries,Supermarket,736,Credit Card
+TXN0111,2026-04-13,Expense,Education,Online course,837,Cash
+TXN0117,2026-04-13,Expense,Shopping,Personal care,471,UPI
+TXN0119,2026-04-14,Expense,Entertainment,Streaming subscription,394,UPI
+TXN0091,2026-04-15,Income,Freelance,Freelance payment,3500,Bank Transfer
+TXN0096,2026-04-16,Expense,Transport,Bus fare,15,Credit Card
+TXN0112,2026-04-16,Expense,Shopping,Personal care,660,UPI
+TXN0101,2026-04-17,Expense,Groceries,Supermarket,564,UPI
+TXN0098,2026-04-18,Expense,Food,Restaurant,998,UPI
+TXN0102,2026-04-18,Expense,Entertainment,Streaming subscription,332,UPI
+TXN0095,2026-04-19,Expense,Transport,Auto ride,229,UPI
+TXN0100,2026-04-19,Expense,Education,Books,195,Credit Card
+TXN0094,2026-04-21,Expense,Groceries,Vegetables,334,UPI
+TXN0105,2026-04-21,Expense,Transport,Auto ride,315,Credit Card
+TXN0108,2026-04-21,Expense,Transport,Auto ride,71,Debit Card
+TXN0113,2026-04-22,Expense,Transport,Fuel,766,Credit Card
+TXN0106,2026-04-24,Expense,Groceries,Supermarket,1407,UPI
+TXN0114,2026-04-25,Expense,Groceries,Supermarket,529,Debit Card
+TXN0115,2026-04-25,Expense,Entertainment,Streaming subscription,314,UPI
+TXN0097,2026-04-26,Expense,Healthcare,Clinic visit,338,Cash
+TXN0118,2026-04-28,Expense,Healthcare,Pharmacy,805,Credit Card
+TXN0099,2026-04-29,Expense,Shopping,Clothing,437,UPI
+TXN0120,2026-05-01,Income,Salary,Monthly salary,42000,Bank Transfer
+TXN0127,2026-05-01,Expense,Shopping,Personal care,712,Cash
+TXN0134,2026-05-01,Expense,Utilities,Internet bill,899,UPI
+TXN0140,2026-05-02,Expense,Groceries,Vegetables,194,Cash
+TXN0121,2026-05-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0138,2026-05-03,Expense,,Personal care,731,UPI
+TXN0128,2026-05-04,Expense,Shopping,Personal care,656,Credit Card
+TXN0123,2026-05-05,Expense,Transport,Auto ride,290,UPI
+TXN0131,2026-05-05,Expense,Transport,Fuel,642,Cash
+TXN0154,2026-05-05,Expense,Transport,Auto ride,333,UPI
+TXN0155,2026-05-05,Expense,Education,Books,722,Cash
+TXN0150,2026-05-06,Expense,Shopping,Personal care,229,Credit Card
+TXN0146,2026-05-07,Expense,Entertainment,Streaming subscription,496,UPI
+TXN0122,2026-05-08,Expense,Utilities,Electricity bill,1200,UPI
+TXN0125,2026-05-08,Expense,Transport,Fuel,639,Credit Card
+TXN0124,2026-05-09,Expense,Healthcare,Clinic visit,755,UPI
+TXN0126,2026-05-09,Expense,Transport,Bus fare,52,Cash
+TXN0142,2026-05-11,Expense,Groceries,Vegetables,410,UPI
+TXN0145,2026-05-12,Expense,Entertainment,Movie ticket,320,UPI
+TXN0129,2026-05-14,Expense,Education,Online course,1021,Cash
+TXN0153,2026-05-15,Expense,Other,Small household purchase,346,UPI
+TXN0144,2026-05-16,Expense,Transport,Bus fare,61,
+TXN0149,2026-05-17,Expense,Transport,Auto ride,236,UPI
+TXN0136,2026-05-18,Expense,Transport,Bus fare,16,Credit Card
+TXN0139,2026-05-18,Expense,Transport,Auto ride,138,UPI
+TXN0135,2026-05-20,Expense,Transport,Fuel,945,UPI
+TXN0133,2026-05-21,Expense,Food,Lunch,141,Cash
+TXN0152,2026-05-21,Expense,Other,Small household purchase,208,Credit Card
+TXN0156,2026-05-21,Expense,Education,Books,551,UPI
+TXN0130,2026-05-24,Expense,Food,Restaurant,427,UPI
+TXN0147,2026-05-24,Expense,Groceries,Supermarket,1828,Cash
+TXN0148,2026-05-25,Expense,Transport,Auto ride,222,Credit Card
+TXN0151,2026-05-25,Expense,Education,Online course,827,Credit Card
+TXN0143,2026-05-27,Expense,Transport,Fuel,556,UPI
+TXN0132,2026-05-28,Expense,Transport,Fuel,794,UPI
+TXN0137,2026-05-31,Expense,Food,Lunch,317,UPI
+TXN0141,2026-05-31,Expense,Transport,Bus fare,75,Cash
+TXN0157,2026-06-01,Income,Salary,Monthly salary,42000,Bank Transfer
+TXN0166,2026-06-01,Expense,Transport,Auto ride,223,UPI
+TXN0179,2026-06-01,Expense,Utilities,Internet bill,780,Credit Card
+TXN0159,2026-06-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0169,2026-06-04,Expense,Transport,Bus fare,60,Cash
+TXN0182,2026-06-04,Expense,Transport,Bus fare,33,Cash
+TXN0161,2026-06-05,Expense,Transport,Auto ride,143,UPI
+TXN0164,2026-06-05,Expense,Other,Small household purchase,568,UPI
+TXN0168,2026-06-05,Expense,Food,Restaurant,981,UPI
+TXN0160,2026-06-08,Expense,Utilities,Electricity bill,800,UPI
+TXN0172,2026-06-08,Expense,Education,Online course,1655,Credit Card
+TXN0180,2026-06-10,Expense,Shopping,Personal care,523,UPI
+TXN0170,2026-06-11,Expense,Shopping,Personal care,178,
+TXN0185,2026-06-12,Expense,Food,Restaurant,809,Debit Card
+TXN0183,2026-06-13,Expense,Other,Small household purchase,149,Credit Card
+TXN0171,2026-06-14,Expense,Food,Lunch,301,UPI
+TXN0158,2026-06-15,Income,Freelance,Freelance payment,5500,Bank Transfer
+TXN0167,2026-06-15,Expense,Groceries,Supermarket,1743,Cash
+TXN0173,2026-06-18,Expense,Food,Lunch,296,Cash
+TXN0178,2026-06-21,Expense,Food,Lunch,301,UPI
+TXN0165,2026-06-22,Expense,Shopping,Clothing,715,UPI
+TXN0177,2026-06-22,Expense,,Tea and snacks,179,Cash
+TXN0174,2026-06-23,Expense,Transport,Fuel,514,Credit Card
+TXN0176,2026-06-24,Expense,Food,Lunch,180,UPI
+TXN0184,2026-06-25,Expense,Shopping,Personal care,410,Credit Card
+TXN0162,2026-06-26,Expense,Healthcare,Pharmacy,782,Debit Card
+TXN0163,2026-06-27,Expense,Groceries,Vegetables,191,UPI
+TXN0181,2026-06-29,Expense,Transport,Fuel,579,
+TXN0175,2026-06-30,Expense,Transport,Fuel,872,Cash
+TXN0186,2026-07-01,Income,Salary,Monthly salary,45000,Bank Transfer
+TXN0212,2026-07-01,Expense,Food,Lunch,226,Cash
+TXN0206,2026-07-02,Expense,Food,Lunch,214,Debit Card
+TXN0187,2026-07-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0213,2026-07-03,Expense,Food,Restaurant,1156,Cash
+TXN0203,2026-07-04,Expense,Food,Tea and snacks,164,UPI
+TXN0192,2026-07-05,Expense,Food,Restaurant,277,UPI
+TXN0198,2026-07-07,Expense,Transport,Fuel,1087,UPI
+TXN0208,2026-07-07,Expense,Food,Lunch,139,Debit Card
+TXN0188,2026-07-08,Expense,Utilities,Electricity bill,1300,UPI
+TXN0201,2026-07-08,Expense,Entertainment,Streaming subscription,465,UPI
+TXN0216,2026-07-08,Expense,Groceries,Supermarket,414,UPI
+TXN0189,2026-07-10,Expense,Utilities,Internet bill,519,UPI
+TXN0211,2026-07-10,Expense,Other,Small household purchase,193,UPI
+TXN0202,2026-07-12,Expense,Entertainment,Movie ticket,488,Debit Card
+TXN0209,2026-07-12,Expense,Transport,Bus fare,74,Debit Card
+TXN0197,2026-07-14,Expense,Groceries,Vegetables,121,UPI
+TXN0217,2026-07-15,Expense,Groceries,Supermarket,1732,Cash
+TXN0199,2026-07-16,Expense,Transport,Fuel,842,UPI
+TXN0204,2026-07-18,Expense,Food,Lunch,167,UPI
+TXN0215,2026-07-18,Expense,Food,Lunch,260,UPI
+TXN0218,2026-07-18,Expense,Food,Lunch,182,UPI
+TXN0191,2026-07-20,Expense,Groceries,Vegetables,345,UPI
+TXN0214,2026-07-21,Expense,Transport,Auto ride,334,Cash
+TXN0219,2026-07-21,Expense,Groceries,Vegetables,435,UPI
+TXN0195,2026-07-23,Expense,Other,Small household purchase,256,UPI
+TXN0196,2026-07-23,Expense,Transport,Fuel,779,Cash
+TXN0200,2026-07-24,Expense,,Internet bill,517,UPI
+TXN0194,2026-07-25,Expense,Food,Lunch,346,UPI
+TXN0205,2026-07-26,Expense,Healthcare,Pharmacy,525,UPI
+TXN0193,2026-07-28,Expense,Food,Tea and snacks,85,UPI
+TXN0190,2026-07-30,Expense,Food,Tea and snacks,135,Cash
+TXN0207,2026-07-30,Expense,Food,Restaurant,633,UPI
+TXN0210,2026-07-31,Expense,Transport,Bus fare,39,Cash
+TXN0220,2026-08-01,Income,Salary,Monthly salary,45000,Bank Transfer
+TXN0242,2026-08-01,Expense,Food,Tea and snacks,72,UPI
+TXN0222,2026-08-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0244,2026-08-05,Expense,Food,Restaurant,865,UPI
+TXN0231,2026-08-06,Expense,Transport,Auto ride,227,Cash
+TXN0247,2026-08-06,Expense,Utilities,Mobile recharge,329,UPI
+TXN0223,2026-08-08,Expense,Utilities,Electricity bill,500,UPI
+TXN0243,2026-08-08,Expense,Shopping,Personal care,483,UPI
+TXN0240,2026-08-09,Expense,,Fuel,756,Cash
+TXN0248,2026-08-10,Expense,Entertainment,Movie ticket,266,Debit Card
+TXN0251,2026-08-10,Expense,Transport,Auto ride,281,UPI
+TXN0232,2026-08-11,Expense,Food,Lunch,169,Cash
+TXN0221,2026-08-15,Income,Freelance,Freelance payment,2000,Bank Transfer
+TXN0236,2026-08-15,Expense,Utilities,Mobile recharge,354,UPI
+TXN0249,2026-08-15,Expense,Shopping,Clothing,1168,Cash
+TXN0228,2026-08-17,Expense,Groceries,Vegetables,282,UPI
+TXN0235,2026-08-17,Expense,Food,Tea and snacks,99,UPI
+TXN0226,2026-08-18,Expense,Groceries,Vegetables,159,UPI
+TXN0245,2026-08-20,Expense,Transport,Bus fare,53,Credit Card
+TXN0229,2026-08-21,Expense,Shopping,Clothing,916,UPI
+TXN0237,2026-08-21,Expense,Food,Tea and snacks,21,UPI
+TXN0233,2026-08-22,Expense,Transport,Bus fare,75,Debit Card
+TXN0246,2026-08-23,Expense,Transport,Fuel,569,UPI
+TXN0250,2026-08-24,Expense,Shopping,Personal care,187,Debit Card
+TXN0238,2026-08-27,Expense,Food,Lunch,246,UPI
+TXN0225,2026-08-28,Expense,Healthcare,Clinic visit,452,Cash
+TXN0241,2026-08-28,Expense,Groceries,Vegetables,260,Debit Card
+TXN0234,2026-08-30,Expense,Food,Tea and snacks,142,UPI
+TXN0224,2026-08-31,Expense,Food,Lunch,344,Debit Card
+TXN0227,2026-08-31,Expense,Healthcare,Pharmacy,814,UPI
+TXN0230,2026-08-31,Expense,Groceries,Supermarket,972,Cash
+TXN0239,2026-08-31,Expense,Food,Restaurant,530,UPI
+TXN0252,2026-09-01,Income,Salary,Monthly salary,45000,Bank Transfer
+TXN0286,2026-09-01,Expense,Transport,Fuel,1078,UPI
+TXN0271,2026-09-02,Expense,Groceries,Supermarket,1184,UPI
+TXN0278,2026-09-02,Expense,Transport,Fuel,868,Cash
+TXN0253,2026-09-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0259,2026-09-04,Expense,Groceries,Supermarket,833,UPI
+TXN0262,2026-09-04,Expense,Food,Restaurant,718,Cash
+TXN0273,2026-09-06,Expense,Groceries,Vegetables,105,Debit Card
+TXN0280,2026-09-06,Expense,Groceries,Vegetables,283,Debit Card
+TXN0254,2026-09-08,Expense,Utilities,Electricity bill,1600,UPI
+TXN0277,2026-09-08,Expense,Education,Books,769,UPI
+TXN0274,2026-09-09,Expense,Transport,Fuel,1094,Debit Card
+TXN0281,2026-09-10,Expense,Groceries,Vegetables,156,Debit Card
+TXN0276,2026-09-11,Expense,Shopping,Personal care,587,Debit Card
+TXN0267,2026-09-12,Expense,Food,Lunch,201,UPI
+TXN0275,2026-09-12,Expense,Entertainment,Movie ticket,218,UPI
+TXN0257,2026-09-14,Expense,Transport,Bus fare,69,UPI
+TXN0263,2026-09-14,Expense,Shopping,Clothing,881,UPI
+TXN0279,2026-09-14,Expense,Transport,Fuel,1056,Debit Card
+TXN0260,2026-09-16,Expense,Transport,Fuel,461,UPI
+TXN0270,2026-09-16,Expense,Other,Small household purchase,162,UPI
+TXN0261,2026-09-18,Expense,Food,Lunch,123,Credit Card
+TXN0282,2026-09-20,Expense,Food,Lunch,252,Cash
+TXN0284,2026-09-20,Expense,Groceries,Vegetables,292,Cash
+TXN0265,2026-09-21,Expense,Shopping,Personal care,573,UPI
+TXN0269,2026-09-22,Expense,Food,Lunch,317,UPI
+TXN0283,2026-09-22,Expense,Shopping,Clothing,1089,UPI
+TXN0272,2026-09-23,Expense,Shopping,Personal care,708,UPI
+TXN0285,2026-09-25,Expense,Other,Small household purchase,563,Cash
+TXN0255,2026-09-26,Expense,Utilities,Internet bill,840,Debit Card
+TXN0287,2026-09-26,Expense,Entertainment,Streaming subscription,444,UPI
+TXN0256,2026-09-27,Expense,Transport,Fuel,659,Debit Card
+TXN0258,2026-09-28,Expense,Utilities,Internet bill,624,Cash
+TXN0266,2026-09-28,Expense,Food,Lunch,328,UPI
+TXN0264,2026-09-29,Expense,Utilities,Mobile recharge,215,Debit Card
+TXN0268,2026-09-30,Expense,Transport,Bus fare,69,Debit Card
+TXN0288,2026-10-01,Income,Salary,Monthly salary,45000,Bank Transfer
+TXN0294,2026-10-01,Expense,Groceries,Vegetables,205,UPI
+TXN0295,2026-10-02,Expense,Food,Lunch,267,Credit Card
+TXN0290,2026-10-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0298,2026-10-03,Expense,Food,Tea and snacks,46,Debit Card
+TXN0304,2026-10-03,Expense,Groceries,Supermarket,1278,
+TXN0313,2026-10-03,Expense,Transport,Auto ride,185,UPI
+TXN0296,2026-10-04,Expense,Other,Small household purchase,649,UPI
+TXN0297,2026-10-05,Expense,Transport,Fuel,410,Debit Card
+TXN0314,2026-10-06,Expense,Groceries,Supermarket,656,UPI
+TXN0302,2026-10-07,Expense,Healthcare,Clinic visit,352,UPI
+TXN0291,2026-10-08,Expense,Utilities,Electricity bill,1200,UPI
+TXN0312,2026-10-09,Expense,Food,Restaurant,345,UPI
+TXN0292,2026-10-10,Expense,Transport,Auto ride,346,Credit Card
+TXN0308,2026-10-11,Expense,Transport,Bus fare,35,Debit Card
+TXN0310,2026-10-13,Expense,Groceries,Vegetables,138,Debit Card
+TXN0289,2026-10-15,Income,Freelance,Freelance payment,4500,Bank Transfer
+TXN0305,2026-10-15,Expense,Groceries,Vegetables,425,Cash
+TXN0311,2026-10-22,Expense,Food,Tea and snacks,43,UPI
+TXN0300,2026-10-24,Expense,Transport,Auto ride,82,Debit Card
+TXN0293,2026-10-25,Expense,Entertainment,Movie ticket,349,UPI
+TXN0306,2026-10-25,Expense,Entertainment,Streaming subscription,247,Debit Card
+TXN0299,2026-10-28,Expense,Food,Tea and snacks,119,UPI
+TXN0309,2026-10-29,Expense,Shopping,Clothing,611,UPI
+TXN0301,2026-10-30,Expense,Education,Books,529,Cash
+TXN0303,2026-10-30,Expense,Food,Tea and snacks,157,UPI
+TXN0307,2026-10-31,Expense,Groceries,Vegetables,479,UPI
+TXN0315,2026-11-01,Income,Salary,Monthly salary,45000,Bank Transfer
+TXN0330,2026-11-02,Expense,Shopping,Clothing,1132,Debit Card
+TXN0335,2026-11-02,Expense,Food,Tea and snacks,140,UPI
+TXN0348,2026-11-02,Expense,Transport,Fuel,580,Debit Card
+TXN0316,2026-11-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0325,2026-11-03,Expense,Other,Small household purchase,590,UPI
+TXN0336,2026-11-04,Expense,Shopping,Personal care,514,Credit Card
+TXN0346,2026-11-06,Expense,Education,Books,231,UPI
+TXN0324,2026-11-07,Expense,Entertainment,Movie ticket,337,UPI
+TXN0328,2026-11-07,Expense,Food,Restaurant,278,Cash
+TXN0342,2026-11-07,Expense,Healthcare,Clinic visit,391,UPI
+TXN0317,2026-11-08,Expense,Utilities,Electricity bill,900,UPI
+TXN0323,2026-11-09,Expense,Utilities,Mobile recharge,315,UPI
+TXN0350,2026-11-11,Expense,Groceries,Vegetables,456,Debit Card
+TXN0319,2026-11-12,Expense,Food,Lunch,322,UPI
+TXN0334,2026-11-14,Expense,Entertainment,Movie ticket,418,Credit Card
+TXN0337,2026-11-14,Expense,Groceries,Supermarket,811,Cash
+TXN0338,2026-11-15,Expense,Groceries,Supermarket,1752,UPI
+TXN0322,2026-11-16,Expense,Food,Restaurant,900,Credit Card
+TXN0329,2026-11-16,Expense,Groceries,Vegetables,366,Debit Card
+TXN0339,2026-11-16,Expense,Food,Tea and snacks,109,UPI
+TXN0344,2026-11-16,Expense,Transport,Auto ride,204,Debit Card
+TXN0321,2026-11-18,Expense,Entertainment,Movie ticket,356,Debit Card
+TXN0318,2026-11-19,Expense,Food,Restaurant,912,UPI
+TXN0320,2026-11-20,Expense,Shopping,Clothing,987,Debit Card
+TXN0343,2026-11-20,Expense,Education,Online course,1413,Cash
+TXN0327,2026-11-21,Expense,Transport,Bus fare,40,Credit Card
+TXN0349,2026-11-23,Expense,Shopping,Personal care,243,Cash
+TXN0345,2026-11-24,Expense,Other,Small household purchase,438,UPI
+TXN0341,2026-11-25,Expense,Groceries,Vegetables,320,UPI
+TXN0333,2026-11-26,Expense,Utilities,Internet bill,706,UPI
+TXN0340,2026-11-27,Expense,Utilities,Mobile recharge,249,Cash
+TXN0332,2026-11-28,Expense,Groceries,Vegetables,285,UPI
+TXN0326,2026-11-30,Expense,Groceries,Supermarket,489,UPI
+TXN0331,2026-11-30,Expense,Transport,Fuel,1001,UPI
+TXN0347,2026-11-30,Expense,Food,Lunch,238,Cash
+TXN0351,2026-12-01,Income,Salary,Monthly salary,45000,Bank Transfer
+TXN0374,2026-12-01,Expense,Groceries,Supermarket,364,UPI
+TXN0365,2026-12-02,Expense,Food,Restaurant,1037,UPI
+TXN0368,2026-12-02,Expense,Food,Restaurant,454,UPI
+TXN0353,2026-12-03,Expense,Housing,Rent,11500,Bank Transfer
+TXN0372,2026-12-03,Expense,Food,Lunch,82,UPI
+TXN0377,2026-12-03,Expense,Transport,Bus fare,32,UPI
+TXN0378,2026-12-03,Expense,Food,Tea and snacks,58,Debit Card
+TXN0381,2026-12-03,Expense,Transport,Auto ride,167,UPI
+TXN0354,2026-12-08,Expense,Utilities,Electricity bill,1300,UPI
+TXN0361,2026-12-09,Expense,Entertainment,Movie ticket,316,UPI
+TXN0355,2026-12-14,Expense,Transport,Fuel,393,UPI
+TXN0352,2026-12-15,Income,Freelance,Freelance payment,4500,Bank Transfer
+TXN0367,2026-12-16,Expense,Healthcare,Pharmacy,305,Credit Card
+TXN0369,2026-12-16,Expense,Transport,Auto ride,299,Cash
+TXN0379,2026-12-16,Expense,Education,Books,170,Debit Card
+TXN0382,2026-12-16,Expense,Food,Lunch,131,UPI
+TXN0360,2026-12-17,Expense,Transport,Fuel,1068,Cash
+TXN0359,2026-12-19,Expense,Shopping,Clothing,2304,UPI
+TXN0380,2026-12-19,Expense,Entertainment,Movie ticket,496,UPI
+TXN0358,2026-12-20,Expense,Utilities,Internet bill,844,UPI
+TXN0362,2026-12-20,Expense,Food,Lunch,269,UPI
+TXN0384,2026-12-20,Expense,Transport,Auto ride,124,Credit Card
+TXN0364,2026-12-21,Expense,Utilities,Mobile recharge,279,Cash
+TXN0385,2026-12-22,Expense,Other,Small household purchase,512,UPI
+TXN0356,2026-12-23,Expense,Shopping,Clothing,512,UPI
+TXN0363,2026-12-24,Expense,Transport,Bus fare,15,UPI
+TXN0366,2026-12-25,Expense,Utilities,Internet bill,526,UPI
+TXN0357,2026-12-26,Expense,Food,Restaurant,840,Credit Card
+TXN0383,2026-12-28,Expense,Food,Tea and snacks,50,UPI
+TXN0370,2026-12-29,Expense,Shopping,Clothing,1261,Credit Card
+TXN0371,2026-12-29,Expense,Groceries,Supermarket,565,UPI
+TXN0376,2026-12-30,Expense,Transport,Fuel,659,UPI
+TXN0373,2026-12-31,Expense,Food,Lunch,99,UPI
+TXN0375,2026-12-31,Expense,Groceries,Vegetables,144,Debit Card
+TXN0033,2026-02-15,Income,Freelance,Freelance payment,3000,Bank Transfer
+TXN0217,2026-07-15,Expense,Groceries,Supermarket,1732,Cash
+TXN0253,2026-09-03,Expense,Housing,Rent,11500,Bank Transfer

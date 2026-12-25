@@ -1,0 +1,16 @@
+Metric,Value
+Total Transactions,385
+Income Transactions,18
+Expense Transactions,367
+Total Income,545000
+Total Expenses,318765
+Total Savings,226235
+Savings Percentage,41.51
+Expense Percentage,58.49
+Average Expense,868.57
+Median Expense,410.0
+Maximum Expense,11500
+Minimum Expense,15
+Highest Expense Category,Housing
+Highest Expense Month,March
+Highest Savings Month,October

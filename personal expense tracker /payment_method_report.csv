@@ -1,0 +1,7 @@
+Payment_Method,Total_Expense,Average_Expense,Transaction_Count
+Bank Transfer,138000,11500.0,12
+Cash,35563,564.4920634920635,63
+Credit Card,19607,478.219512195122,41
+Debit Card,22856,431.24528301886795,53
+UPI,100531,520.8860103626943,193
+unknown,2208,441.6,5
